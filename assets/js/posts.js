@@ -33,7 +33,8 @@ var MD_POSTS = [
   'me',
   'ids-ips',
   'retro',
-  'fuzzing'
+  'fuzzing',
+  'A03'
 ];
 
 /* ---------- helpers ---------- */
