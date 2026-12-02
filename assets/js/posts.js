@@ -35,7 +35,9 @@ var MD_POSTS = [
   'retro',
   'fuzzing',
   'A03',
-  'Recent_Incident'
+  'Case01_Axios',
+  'Case02_redhat',
+  'Case03_tanstack'
 ];
 
 /* ---------- helpers ---------- */
