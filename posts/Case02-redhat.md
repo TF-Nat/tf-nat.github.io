@@ -1,5 +1,5 @@
 ---
-title: "최신 보안 사고 사례 분석 2 - Miasma: Red Hat npm Supply Chain Worm (2026.6)"
+title: 최신 보안 사고 사례 분석 2 - Miasma: Red Hat npm Supply Chain Worm (2026.6)
 cat: notes
 date: 2026.12.02
 summary: VS Code 확장 프로그램으로 뚫린 개발자 계정이 어떻게 npm 패키지와 클라우드까지 위협했는지 분석
