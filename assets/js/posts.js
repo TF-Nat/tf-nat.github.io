@@ -34,7 +34,8 @@ var MD_POSTS = [
   'ids-ips',
   'retro',
   'fuzzing',
-  'A03'
+  'A03',
+  'Recent_Incident'
 ];
 
 /* ---------- helpers ---------- */
