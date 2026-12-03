@@ -37,7 +37,8 @@ var MD_POSTS = [
   'A03',
   'Case01-Axios',
   'Case02-redhat',
-  'Case03-tanstack'
+  'Case03-tanstack',
+  'paper_deathisnottheend'
 ];
 
 /* ---------- helpers ---------- */
