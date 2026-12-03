@@ -1,5 +1,5 @@
 ---
-title: 최신 보안 사고 사례 분석 - Axios npm Supply Chain Attack (2026.3)
+title: 최신 보안 사고 사례 분석 1 - Axios npm Supply Chain Attack (2026.3)
 cat: notes
 date: 2026.12.02
 summary: 관리자 계정을 노린 사회공학 공격이 어떻게 Axios npm 패키지 공급망 공격으로 이어졌는지 분석
